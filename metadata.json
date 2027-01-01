@@ -1,0 +1,6 @@
+{
+  "name": "Minbill TN — Tamil Nadu Electricity Bill Calculator",
+  "description": "Calculate Tamil Nadu (TNPDCL / TNERC) bi-monthly electricity bills and consumption units from before and after meter readings, including the 200 free units scheme, slab breakdown, due date, and reading history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
